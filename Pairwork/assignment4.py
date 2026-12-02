@@ -2,7 +2,7 @@ import requests
 import pandas as pd
 from config import API_KEY, BASE_URL
  
-query = "women esports"
+query = "women esports, women gaming, female gamers, female esports players"
  
 url = f"{BASE_URL}?apikey={API_KEY}&q={query}&language=en"
  
